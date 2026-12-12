@@ -48,7 +48,9 @@ def documents():
         title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", inner))).strip() or os.path.basename(url)
         found.setdefault(url, title)
     if not found:
-        raise RuntimeError("aucun document trouvé sur la page (structure du site changée ?)")
+        title = re.search(r"<title>(.*?)</title>", page, re.S | re.I)
+        raise RuntimeError("aucun document trouvé sur la page (%d caractères, titre « %s », début : %r)"
+                           % (len(page), title.group(1).strip() if title else "?", page[:300]))
     docs = {}
     for url, title in sorted(found.items()):
         r = get(url)
