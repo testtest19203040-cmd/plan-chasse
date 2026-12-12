@@ -1,0 +1,65 @@
+{
+ "checked": "2026-12-12T16:07:22Z",
+ "documents": {
+  "https://amodiachasse.eauxetforets.gov.ma/uploads/documentsLiens/22f360350d8cf3f4de0cc5b9a11543f1F.pdf": {
+   "title": "CPS MIXTE",
+   "sha256": "7cc49be21d2b2b440f702ddb3b65ebc42c83d8bad4419476a1a2a05ee63e3edf",
+   "size": 1171848,
+   "lastModified": "Tue, 28 Oct 2025 13:50:41 GMT"
+  },
+  "https://amodiachasse.eauxetforets.gov.ma/uploads/documentsLiens/63e105d737b9dfcad09fceea9b842e262.pdf": {
+   "title": "Procédure ADC N°28 du 08/04/2022",
+   "sha256": "491705d250706dfa8ce914dc441c9795e204a2ba9da2505db6302f4289ddb9c2",
+   "size": 1956007,
+   "lastModified": "Wed, 17 Sep 2025 09:23:58 GMT"
+  },
+  "https://amodiachasse.eauxetforets.gov.ma/uploads/documentsLiens/80496a16c3a714fb6fb09d3db046ef2cR.pdf": {
+   "title": "Arrête annuel de la chasse 26-27 (AR)",
+   "sha256": "0404c6c044ea37ea1269753ce9f47c34f9e4a14151e6d263427d3e0bb9bf2e7f",
+   "size": 2057792,
+   "lastModified": "Wed, 07 Oct 2026 11:15:19 GMT"
+  },
+  "https://amodiachasse.eauxetforets.gov.ma/uploads/documentsLiens/8918ea64c10767520cf72cc6929844f6F.pdf": {
+   "title": "JEU DE RESERVES 24-27",
+   "sha256": "823f3ab7dcb6c7a8be4ad9c20e4b339506225106b3fbadc8b287da4d8cb1cb72",
+   "size": 6134976,
+   "lastModified": "Wed, 07 Oct 2026 11:19:22 GMT"
+  },
+  "https://amodiachasse.eauxetforets.gov.ma/uploads/documentsLiens/960b46139ff729006c8ece0e975928475.pdf": {
+   "title": "Note de cadrage",
+   "sha256": "c54db5caeb9f379c1265369ea3603822e2c3d852388a1e5acb80c84712d279b5",
+   "size": 911947,
+   "lastModified": "Wed, 17 Sep 2025 09:24:00 GMT"
+  },
+  "https://amodiachasse.eauxetforets.gov.ma/uploads/documentsLiens/98b7dd029818b439c578c018942a0a80e.pdf": {
+   "title": "Guide d'utilisation système",
+   "sha256": "363739104aeac81f982855063a0c523f8c9409dfa07e95f79f6ad6e2b178bb9b",
+   "size": 7244496,
+   "lastModified": "Wed, 28 Oct 2026 11:24:32 GMT"
+  },
+  "https://amodiachasse.eauxetforets.gov.ma/uploads/documentsLiens/a9f74936d791616ef8cdc0ffc144aad4F.pdf": {
+   "title": "CPS associtif",
+   "sha256": "cefc9d47364947f90bc319737617b7e8da6384e9024aa87e90efc55ed61138dd",
+   "size": 1064975,
+   "lastModified": "Tue, 28 Oct 2025 13:51:11 GMT"
+  },
+  "https://amodiachasse.eauxetforets.gov.ma/uploads/documentsLiens/b0e7a288a2e5b81b083016978506999cR.pdf": {
+   "title": "Arrête annuel de la chasse 26-27 (FR)",
+   "sha256": "48e5f06737caac64177f5ae39aca5ca71fec455685aa55483bdffe1a8d9c0317",
+   "size": 2852125,
+   "lastModified": "Wed, 07 Oct 2026 11:15:54 GMT"
+  },
+  "https://amodiachasse.eauxetforets.gov.ma/uploads/documentsLiens/ba9b4ed7449fe13372b33596107e8ef1F.pdf": {
+   "title": "Procédure N°28 /Annexes",
+   "sha256": "57ca97bd7d9d1d03fc2f6c717e4281c0d15d4e32ddc7870d7111cf1ae16f7d5e",
+   "size": 641054,
+   "lastModified": "Tue, 28 Oct 2025 13:47:45 GMT"
+  },
+  "https://amodiachasse.eauxetforets.gov.ma/uploads/documentsLiens/d9e5a862c97e76a45adfdedc5d77e58fF.pdf": {
+   "title": "CPS touristique",
+   "sha256": "9ba377543548dbec3c010a64f4f46153962bdc23736d7b42a2342c44c1e7ea2f",
+   "size": 933949,
+   "lastModified": "Tue, 28 Oct 2025 13:51:46 GMT"
+  }
+ }
+}
