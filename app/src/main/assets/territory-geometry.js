@@ -15,11 +15,14 @@
         const type = (description.match(/^TYPE:\s*(.+)$/im)?.[1] || '').trim().toLowerCase();
         if (type === 'rp' || /\brp\b|réserves? permanentes?|reserves? permanentes?|réserve biologique|reserve biologique/.test(text)) return 'Réserve';
         if (/jeu\s*b/i.test(type + ' ' + text)) return 'Jeu B';
+        if (/^jeu\s*a\b/.test(type)) return 'Jeu A';
         if (/soci[eé]t[eé]|sarl/.test(type)) return 'Société';
         if (/didactique/.test(type + ' ' + text)) return 'Lot didactique';
         if (/immeuble|rural/.test(type)) return 'Immeuble rural';
         if (/provincial/.test(type)) return 'Lot provincial';
         if (/association/.test(type) || /amodiation/.test(text)) return 'Association';
+        // Zone du calque « réserves » de l'ANEF (champ Num, sans amodiataire) au type inconnu : fermée par prudence.
+        if (/^Num:/im.test(description) && !/^AMODIATAIR:/im.test(description)) return 'Réserve';
         return 'Territoire';
     }
     const api = { inRing, contains, category };
